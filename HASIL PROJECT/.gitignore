@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Binaries & build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/tmp/
+
+# Test coverage
+*.out
+coverage.html
+
+# IDE
+.vscode/
+.idea/
