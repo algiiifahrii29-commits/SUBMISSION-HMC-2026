@@ -7,9 +7,10 @@ import (
 	"net/mail"
 	"strings"
 
-	"golang.org/x/crypto/bcrypt"
 	"taskflow-api/internal/domain"
 	"taskflow-api/internal/pkg/jwtutil"
+
+	"golang.org/x/crypto/bcrypt"
 )
 
 // AuthService menangani proses registrasi, login, dan pengambilan profil user.
